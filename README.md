@@ -2,6 +2,11 @@
 
 Проект содержит четыре самостоятельных решения для отправки, генератор тестовых данных, бенчмарк и построение графиков.
 
+## Ссылки
+
+- Репозиторий: https://github.com/suprend/string-sort
+- Архив проекта: https://github.com/suprend/string-sort/archive/refs/heads/main.zip
+
 ## Файлы
 
 - `submissions/A1m.cpp` - STRING MERGE SORT с LCP.
