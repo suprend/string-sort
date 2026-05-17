@@ -1,0 +1,15 @@
+# Build artifacts
+/benchmark
+/main
+/test_correctness
+/test_submissions_reuse
+/submissions/A1m
+/submissions/A1q
+/submissions/A1r
+/submissions/A1rq
+
+# Python environment and caches
+/.venv/
+/.matplotlib/
+__pycache__/
+*.pyc
